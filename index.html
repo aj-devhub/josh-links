@@ -13,20 +13,22 @@
 
 <body>
 
+    <!-- Random gaming background (light mode only) -->
+    <div class="bg-layer" id="bg-layer"></div>
+
     <main class="container">
         <!-- Top Bar with Theme Toggle -->
         <header class="top-bar">
-            <!-- Theme Toggle Button -->
-            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
-                🌙
-            </button>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">🌙</button>
         </header>
 
         <!-- Profile Section -->
         <section class="profile">
-            <img class="avatar" src="images/profile.png" alt="JOSHÆ Profile Picture">
-            
+            <div class="avatar-ring">
+                <img class="avatar" src="images/profile.png" alt="JOSHÆ Profile Picture">
+            </div>
             <h1 class="username">@joshffx12</h1>
+            <p class="tagline">Creator • Free Fire • Business</p>
 
             <!-- Social Icons Row -->
             <div class="social-icons">
@@ -80,15 +82,54 @@
             </a>
         </section>
 
+        <!-- Files Heading + Telegram -->
+        <section class="files-telegram">
+            <h2 class="files-heading">Headshot Invertido Walls FF 2022 – All Files</h2>
+
+            <a href="https://t.me/joshffx" target="_blank" rel="noopener" class="telegram-card">
+                <span class="tg-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M9.04 15.47l-.38 5.34c.54 0 .78-.23 1.06-.5l2.55-2.44 5.29 3.88c.97.53 1.66.25 1.92-.9l3.48-16.3c.3-1.42-.51-1.98-1.45-1.63L1.6 9.6c-1.39.54-1.37 1.32-.24 1.67l4.98 1.56L17.8 6.1c.54-.36 1.04-.16.63.2z"/>
+                    </svg>
+                </span>
+                <span class="tg-text">
+                    JoshÆ for business only
+                    <small>t.me/joshffx</small>
+                </span>
+                <span class="tg-arrow">›</span>
+            </a>
+        </section>
+
+        <!-- Show Love / Send Money Section -->
+        <section class="support-section">
+            <h2 class="support-heading">If you want to show love, send money to my aza</h2>
+
+            <button id="copy-opay-btn" class="support-card" type="button">
+                <span class="support-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                    </svg>
+                </span>
+                <span class="support-text">
+                    Send Money to My Aza
+                    <small id="opay-details">OPay • 7071514178 • Joshua Oluwatimileyin</small>
+                </span>
+                <span class="support-arrow" id="opay-arrow">›</span>
+            </button>
+
+            <!-- Toast confirmation -->
+            <div id="copy-toast" class="copy-toast" role="status" aria-live="polite">
+                ✅ Account number copied!
+            </div>
+        </section>
+
+        <!-- Footer -->
         <footer class="footer-links">
-            <a href="#">Cookie Preferences</a> • <a href="#">Report</a> • <a href="#">Privacy</a>
-            <br>
-            <a href="#">Explore</a> • <a href="#">About this account</a> • <a href="#">JoshÆ</a>
+            JoshÆ
         </footer>
 
     </main>
 
-    <!-- Link your JS file here -->
     <script src="scripts/script.js"></script>
 </body>
 </html>
